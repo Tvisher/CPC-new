@@ -59,6 +59,8 @@ document.addEventListener("click", (e) => {
   if (target.closest(".prev-arrow")) {
     mainSlider.slidePrev(800);
   }
+
+
 });
 
 const header = document.querySelector("header.header");
@@ -234,3 +236,23 @@ document.addEventListener('DOMContentLoaded', () => {
     progressLine.style.width = `${percentage}%`;
   });
 });
+
+const letterSlider = document.querySelector('.letter-slider');
+if (letterSlider) {
+  const lettersSliderInit = new Swiper(letterSlider, {
+    spaceBetween: 15,
+    speed: 800,
+    slidesPerView: 'auto',
+  });
+
+  document.addEventListener('click', (e) => {
+    const target = e.target;
+    if (target.closest('.letter-item')) {
+      const currentLetter = target.closest('.letter-item');
+      const prevActiveLetter = document.querySelector('.letter-item.active');
+      prevActiveLetter && prevActiveLetter.classList.remove('active');
+      currentLetter.classList.add('active');
+      letterSlider.setAttribute('data-selected-letter', currentLetter.getAttribute('data-letter'));
+    }
+  })
+}

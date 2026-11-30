@@ -3536,4 +3536,52 @@ a.geography-toggle-item__head {
   }
 }
 
+
+.nine-may-block {
+  background-image: url(../img/nine-may-block-bg.jpg);
+  background-position: top right;
+}
+
+.letter-slider {
+  overflow: visible;
+  cursor: grab;
+}
+
+.letter-item {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #212732;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  box-shadow: 0 4px 24px 0 rgba(177, 177, 177, 0.25);
+  border: 1px solid #DDD;
+  cursor: pointer;
+  pointer-events: none;
+
+  &.has-items {
+    border: none;
+    background-color: #fff;
+    pointer-events: all;
+
+  }
+
+  &.all-letter {
+    border-radius: 72px;
+    width: 80px;
+    text-transform: initial;
+  }
+
+  &.active {
+    color: #fff;
+    background-color: #134395;
+  }
+}
+
 @import "./media";
