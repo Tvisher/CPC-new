@@ -3545,43 +3545,111 @@ a.geography-toggle-item__head {
 .letter-slider {
   overflow: visible;
   cursor: grab;
-  margin-bottom: 40px;
+  margin-bottom: 2.5rem;
 }
 
 .letter-item {
-  width: 40px;
-  height: 40px;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: 50%;
   color: #212732;
   text-align: center;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
   line-height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   text-transform: uppercase;
-  box-shadow: 0 4px 24px 0 rgba(177, 177, 177, 0.25);
-  border: 1px solid #DDD;
+  box-shadow: 0 0.25rem 1.5rem 0 rgba(177, 177, 177, 0.25);
+  border: 0.0625rem solid #DDD;
   cursor: pointer;
-  pointer-events: none;
 
   &.has-items {
     border: none;
     background-color: #fff;
-    pointer-events: all;
 
   }
 
   &.all-letter {
-    border-radius: 72px;
-    width: 80px;
+    border-radius: 4.5rem;
+    width: 5rem;
     text-transform: initial;
   }
 
   &.active {
     color: #fff;
     background-color: #134395;
+  }
+}
+
+.veterans-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem 2rem;
+}
+
+.veteran-item {
+  width: calc(25% - 1.5rem);
+  border-radius: 1rem;
+  background: #FFF;
+  box-shadow: 0 0.25rem 1.5rem 0 rgba(177, 177, 177, 0.25);
+  display: block;
+  overflow: hidden;
+
+}
+
+.veteran-item__image {
+  width: 100%;
+  height: 0rem;
+  padding-top: 120%;
+  position: relative;
+  overflow: hidden;
+}
+
+.veteran-item__image-wrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.veteran-item__content {
+  padding: 1.25rem 1.5rem 1.5rem 1.5rem;
+}
+
+.veteran-item__name {
+  color: #212732;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 150%;
+  margin-bottom: 2rem;
+}
+
+.veteran-item__btn {
+  padding: 1rem;
+  border-radius: 2.5rem;
+  background: linear-gradient(90deg, #DDD 0%, #FFF4E6 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    width: 5.3125rem;
+    height: 100%;
+    right: 0;
+    top: 0;
+    position: absolute;
+    content: '';
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='85' height='56' viewBox='0 0 85 56' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0_1298_3463)'%3e%3crect x='69.0527' y='-12.9961' width='1.30839' height='106.318' transform='rotate(45 69.0527 -12.9961)' fill='%23E68600'/%3e%3crect x='69.9766' y='-12.0742' width='6.02911' height='106.318' transform='rotate(45 69.9766 -12.0742)' fill='%23212732'/%3e%3crect x='74.2402' y='-7.8125' width='6.02911' height='106.318' transform='rotate(45 74.2402 -7.8125)' fill='%23E68600'/%3e%3crect x='78.5039' y='-3.54688' width='6.02911' height='106.318' transform='rotate(45 78.5039 -3.54688)' fill='%23212732'/%3e%3crect x='82.7676' y='0.714844' width='6.02911' height='106.318' transform='rotate(45 82.7676 0.714844)' fill='%23E68600'/%3e%3crect x='87.0303' y='4.98047' width='6.02911' height='106.318' transform='rotate(45 87.0303 4.98047)' fill='%23212732'/%3e%3crect x='91.2939' y='9.24219' width='1.30839' height='106.318' transform='rotate(45 91.2939 9.24219)' fill='%23E68600'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0_1298_3463'%3e%3crect width='85' height='56' fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
   }
 }
 

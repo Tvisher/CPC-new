@@ -34,6 +34,10 @@
     font-size: 16px;
   }
 
+  .veteran-item {
+    width: calc(33.33% - 22px);
+  }
+
   .gallery-list {
     gap: 20px;
   }
@@ -307,6 +311,11 @@
     }
   }
 
+
+  .veteran-item {
+    width: calc(50% - 16px);
+  }
+
   .ecoinformer-block {
     padding: 30px;
   }
@@ -326,6 +335,11 @@
       width: 100%;
     }
   }
+
+  .veteran-item {
+    width: 100%;
+  }
+
 
   .video-gallery .gallery-item {
     width: 100%;
@@ -637,6 +651,24 @@
 }
 
 @media (max-width: 576px) {
+  .children-talent-block {
+    border-radius: 16px;
+  }
+
+  .nine-may-block br {
+    display: none;
+  }
+
+  .nine-may-block {
+    padding-bottom: 32px;
+    background-image: url(../img/nine-may-block-bg-mob.jpg);
+    background-position: bottom;
+  }
+
+  .nine-may-block .red-btn {
+    margin-top: 280px;
+  }
+
   .gallery-item {
     width: calc(50% - 5px);
   }

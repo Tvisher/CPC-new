@@ -247,7 +247,7 @@ if (letterSlider) {
 
   document.addEventListener('click', (e) => {
     const target = e.target;
-    if (target.closest('.letter-item')) {
+    if (target.closest('.letter-item.has-items')) {
       const currentLetter = target.closest('.letter-item');
       const prevActiveLetter = document.querySelector('.letter-item.active');
       prevActiveLetter && prevActiveLetter.classList.remove('active');
