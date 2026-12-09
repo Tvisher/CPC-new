@@ -256,3 +256,75 @@ if (letterSlider) {
     }
   })
 }
+
+
+
+
+document.querySelectorAll('[data-history]').forEach((widget) => {
+  const buttons = [...widget.querySelectorAll('[data-history-year]')];
+  const events = [...widget.querySelectorAll('[data-history-event]')];
+  const empty = widget.querySelector('[data-history-empty]');
+  const track = widget.querySelector('.history-years');
+  const previous = widget.querySelector('[data-history-prev]');
+  const next = widget.querySelector('[data-history-next]');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const refreshOverflow = () => track.classList.toggle('can-drag', track.scrollWidth > track.clientWidth);
+  refreshOverflow();
+  new ResizeObserver(refreshOverflow).observe(track);
+
+  let drag = null;
+  let suppressClick = false;
+  track.addEventListener('pointerdown', event => {
+    suppressClick = false;
+    if (event.pointerType !== 'mouse' || event.button !== 0 || track.scrollWidth <= track.clientWidth) return;
+    drag = { id: event.pointerId, x: event.clientX, left: track.scrollLeft };
+    event.target.setPointerCapture(event.pointerId);
+  });
+  track.addEventListener('pointermove', event => {
+    if (event.pointerId !== drag?.id) return;
+    const delta = event.clientX - drag.x;
+    if (!suppressClick && Math.abs(delta) < 5) return;
+    suppressClick = true;
+    track.classList.add('is-dragging');
+    track.scrollLeft = drag.left - delta;
+  });
+  const endDrag = event => {
+    if (event.pointerId !== drag?.id) return;
+    drag = null;
+    track.classList.remove('is-dragging');
+  };
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) track.addEventListener(type, endDrag);
+  track.addEventListener('click', event => {
+    if (!suppressClick || event.detail === 0) return;
+    event.preventDefault();
+    event.stopPropagation();
+    suppressClick = false;
+  }, true);
+  let selected = 0;
+  const select = (index, scroll = true) => {
+    if (!buttons.length) return;
+    selected = Math.max(0, Math.min(index, buttons.length - 1));
+    const active = buttons[selected];
+    const year = active.dataset.historyYear;
+    buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === selected)));
+    let found = false;
+    events.forEach((event) => { const show = event.dataset.historyEvent === year; event.hidden = !show; found ||= show; });
+    empty.hidden = found;
+    previous.disabled = selected === 0;
+    next.disabled = selected === buttons.length - 1;
+    if (scroll) track.scrollTo({ left: active.offsetLeft - (track.clientWidth - active.offsetWidth) / 2, behavior: motion.matches ? 'instant' : 'smooth' });
+  };
+  buttons.forEach((button, index) => button.addEventListener('click', () => select(index)));
+  previous.addEventListener('click', () => select(selected - 1));
+  next.addEventListener('click', () => select(selected + 1));
+  track.addEventListener('keydown', (event) => {
+    const target = {
+      ArrowLeft: selected - 1, ArrowRight: selected + 1, Home: 0, End: buttons.length - 1
+    }[event.key];
+    if (target === undefined) return;
+    event.preventDefault();
+    select(target);
+    buttons[selected]?.focus({ preventScroll: true });
+  });
+  select(Math.max(0, buttons.findIndex((x) => x.getAttribute('aria-pressed') === 'true')), false);
+});
