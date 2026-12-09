@@ -3653,4 +3653,135 @@ a.geography-toggle-item__head {
   }
 }
 
+
+.about-plate {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: left center;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  width: 100%;
+  margin-top: 4.375rem;
+  margin-bottom: 2rem;
+}
+
+.about-plate__logo {
+  width: 13.125rem;
+  height: 3.125rem;
+  margin-bottom: 6.25rem;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+.about-plate__content {
+  max-width: 51.25rem;
+}
+
+.about-plate__title {
+  color: #FFF;
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 120%;
+  margin-bottom: 1.25rem;
+}
+
+.about-plate__descr {
+  color: #FFF;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 170%;
+}
+
+.about-plate-geography {
+  display: block;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  border-radius: 1.5rem;
+  border: 0.0625rem solid #CCC;
+  margin-bottom: 4.5rem;
+  overflow: hidden;
+}
+
+.about-plate-geography__title {
+  color: #212732;
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 120%;
+  margin-bottom: 2.5rem;
+}
+
+.about-plate-geography__content {
+  padding: 2.5rem;
+  padding-bottom: 3.125rem;
+}
+
+.about-plate-geography__btn {
+  max-width: 19.3125rem;
+  color: #FFF;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.about-page-h2 {
+  color: #212732;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 130%;
+  margin-bottom: 1.25rem;
+}
+
+.about-page-descr {
+  color: #212732;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 170%;
+  max-width: 60rem;
+}
+
+.about-page__image {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  margin: 3rem 0;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.about-plate__position {
+  color: #FFF;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 170%;
+}
+
+.person-plate {
+  .about-plate__title {
+    margin-bottom: 0;
+  }
+
+  .about-plate__descr {
+    margin-top: 2rem;
+  }
+
+  .about-plate__descr {
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 190%;
+  }
+
+  .about-plate__content {
+    max-width: 55.3125rem;
+  }
+}
+
 @import "./media";
