@@ -721,6 +721,7 @@ body {
   background-color: #212732;
   // position: relative;
   // z-index: 4;
+  margin-top: auto;
 }
 
 .footer__top {
@@ -796,6 +797,9 @@ body {
   padding-left: 4.5rem;
   position: relative;
   background-color: #F4F4F4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 
   &::before {
     position: absolute;
@@ -4092,6 +4096,81 @@ a.history-card {
     &:hover {
       color: #134395;
     }
+  }
+}
+
+.contacts-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.contact-block {
+  width: calc(33.33% - 1.375rem);
+  border-radius: 1rem;
+  background: #FFF;
+  padding: 1.25rem 1.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.contact-block__head {
+  padding-bottom: 1rem;
+  border-bottom: 0.0625rem solid #CCC;
+}
+
+.contact-block__head-wrapper {
+  display: flex;
+  gap: 0.625rem;
+  align-items: center;
+}
+
+.contact-block__ico {
+  width: 1.5rem;
+  height: 1.5rem;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.contact-block__name {
+  color: #212732;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.contact-block__descr {
+  color: #60646B;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 190%;
+}
+
+.contact-block__body {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-block__link {
+  color: #212732;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 170%;
+  text-decoration-line: underline;
+}
+
+.contact-block.blue-block {
+  background-image: url(../img/contack-block-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  * {
+    color: #fff;
   }
 }
 
