@@ -1395,6 +1395,10 @@ header,
 
   p {
     margin: 2.5rem 0;
+    color: #212732;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 190%;
   }
 
   h2 {
@@ -4172,6 +4176,11 @@ a.history-card {
   * {
     color: #fff;
   }
+}
+
+.about-project-image {
+  margin-bottom: 4.5rem;
+  width: 100%;
 }
 
 @import "./media";
