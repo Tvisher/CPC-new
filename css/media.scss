@@ -712,6 +712,18 @@
     }
   }
 
+  .history-controls {
+    gap: 10px;
+  }
+
+  .history-years {
+    margin-bottom: 20px;
+  }
+
+  .history-year-btn {
+    padding: 10px 20px;
+  }
+
   .person-plate {
     background-image: url(../img/about/about-page-person-mob.jpg);
     background-position: top center;
@@ -729,6 +741,7 @@
     .about-plate__descr {
       background-color: #212732;
       padding-bottom: 20px;
+      padding-top: 20px;
     }
   }
 
