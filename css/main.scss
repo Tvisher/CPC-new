@@ -3671,6 +3671,7 @@ a.geography-toggle-item__head {
   width: 100%;
   margin-top: 4.375rem;
   margin-bottom: 2rem;
+  background-image: url('../img/about/about-plate-bg.jpg');
 }
 
 .about-plate__logo {
@@ -3714,6 +3715,7 @@ a.geography-toggle-item__head {
   border: 0.0625rem solid #CCC;
   margin-bottom: 4.5rem;
   overflow: hidden;
+  background-image: url('../img/about/about-plate-geography-bg.jpg');
 }
 
 .about-plate-geography__title {
@@ -3774,7 +3776,10 @@ a.geography-toggle-item__head {
 }
 
 .person-plate {
+  background-position: right;
   margin-top: 48px;
+  background-image: url('../img/about/about-page-person.jpg');
+  overflow: hidden;
 
   .about-plate__title {
     margin-bottom: 0;

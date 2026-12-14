@@ -26,6 +26,8 @@
       width: calc(25% - 23px);
     }
   }
+
+
 }
 
 @media (max-width: 1120px) {
@@ -302,6 +304,32 @@
   .atmo-wrapper {
     gap: 20px;
   }
+
+  .about-plate__title,
+  .about-plate-geography__title {
+    font-size: 36px;
+  }
+
+  .about-plate__logo {
+    margin-bottom: 30px;
+  }
+
+  .history-widget {
+    padding: 40px 0;
+  }
+
+  .history-control {
+    width: 40px;
+    height: 40px;
+  }
+
+  .history-event {
+    gap: 20px;
+  }
+
+  .history-card {
+    width: calc(33.33% - 13.333px);
+  }
 }
 
 @media (max-width: 992px) {
@@ -311,6 +339,22 @@
     }
   }
 
+  .about-plate-geography {
+    background-image: url(../img/about/about-plate-geography-bg-mob.jpg);
+    padding: 20px;
+    height: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    .about-plate-geography__content {
+      padding: 0;
+    }
+
+    .about-plate-geography__title {
+      margin-bottom: 20px;
+    }
+  }
 
   .veteran-item {
     width: calc(50% - 16px);
@@ -334,6 +378,10 @@
     .sp-item {
       width: 100%;
     }
+  }
+
+  .history-card {
+    width: calc(50% - 10px);
   }
 
   .veteran-item {
@@ -651,6 +699,54 @@
 }
 
 @media (max-width: 576px) {
+  .about-plate__title {
+    font-size: 32px;
+  }
+
+  .about-plate {
+    background-image: url(../img/about/about-plate-bg-mob.jpg);
+    background-position: top center;
+
+    .about-plate__logo {
+      margin-bottom: 88vw;
+    }
+  }
+
+  .person-plate {
+    background-image: url(../img/about/about-page-person-mob.jpg);
+    background-position: top center;
+    background-size: contain;
+    background-color: #212732;
+    padding: 0 !important;
+    padding-top: 92vw !important;
+
+    .about-plate__title,
+    .about-plate__position,
+    .about-plate__descr {
+      padding: 0px 20px;
+    }
+
+    .about-plate__descr {
+      background-color: #212732;
+      padding-bottom: 20px;
+    }
+  }
+
+
+
+  .about-page__image,
+  .video-block.about-video {
+    margin-bottom: 40px;
+  }
+
+  .history-card {
+    width: 100%;
+  }
+
+  .about-plate {
+    padding: 20px;
+  }
+
   .children-talent-block {
     border-radius: 16px;
   }
