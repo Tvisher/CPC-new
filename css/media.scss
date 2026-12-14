@@ -36,6 +36,21 @@
     font-size: 16px;
   }
 
+  .sitemap,
+  .contacts-list {
+    gap: 20px;
+  }
+
+
+  .sitemap-item,
+  .contact-block {
+    width: calc(50% - 10px);
+  }
+
+  .archive-item {
+    width: calc(25% - 18px);
+  }
+
   .veteran-item {
     width: calc(33.33% - 22px);
   }
@@ -333,6 +348,11 @@
 }
 
 @media (max-width: 992px) {
+
+  .archive-item {
+    width: calc(33.33% - 16px);
+  }
+
   .without-danger-list {
     .sp-item {
       width: calc(33.33% - 23px);
@@ -374,10 +394,31 @@
 }
 
 @media (max-width: 768px) {
+  .about-project-image {
+    margin-bottom: 40px;
+  }
+
+  .archive-items {
+    gap: 20px;
+  }
+
+  .contacts-list {
+    padding-top: 40px;
+  }
+
+  .contact-block,
+  .sitemap-item {
+    width: 100%;
+  }
+
   .without-danger-list {
     .sp-item {
       width: 100%;
     }
+  }
+
+  .archive-item {
+    width: calc(50% - 10px);
   }
 
   .history-card {
@@ -703,6 +744,15 @@
     font-size: 32px;
   }
 
+  .archive-list {
+    padding-top: 40px;
+  }
+
+  .archive-item {
+    width: 100%;
+  }
+
+
   .about-plate {
     background-image: url(../img/about/about-plate-bg-mob.jpg);
     background-position: top center;
@@ -742,7 +792,16 @@
       background-color: #212732;
       padding-bottom: 20px;
       padding-top: 20px;
+      margin-top: 0px;
     }
+
+    .about-plate__position {
+      margin-bottom: 20px;
+    }
+  }
+
+  .about-plate {
+    margin-top: 40px;
   }
 
 
