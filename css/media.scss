@@ -398,6 +398,36 @@
     margin-bottom: 40px;
   }
 
+  .search-result-item__head {
+    font-size: 18px;
+  }
+
+  .search-result-item__descr,
+  .search-result-item__date,
+  .search-result-item__tag {
+    font-size: 14px;
+  }
+
+  .filters-list {
+    margin-bottom: 20px;
+  }
+
+  .search-result-list {
+    margin-bottom: 30px;
+  }
+
+  .pagination__list {
+    gap: 10px;
+  }
+
+  .pagination {
+    gap: 15px;
+  }
+
+  .search-result-item {
+    padding: 15px;
+  }
+
   .archive-items {
     gap: 20px;
   }

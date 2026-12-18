@@ -149,8 +149,53 @@ if (resetFilter) {
 
 function submitFilters() {
   console.log(filterParams);
-}
 
+  window.history.replaceState(
+    null,
+    '',
+    window.location.pathname
+  );
+
+  let urlSect = (window.location.origin + window.location.pathname).split('/')
+    .filter(Boolean)
+    .pop();
+
+  $.ajax({
+    url: '/ajax/sectArticlesFilter.php',
+    type: 'POST',
+    dataType: 'json',
+    data: {
+      filterParams,
+      urlSect: urlSect
+    },
+    success: function (data) {
+      $('.articles').html(data["articles"]);
+
+      if (filterParams["reset"] != "yes") {
+        $(".sect_art").attr('data-allpages', data["sectpages"]);
+        $('.sect_art').addClass('sect_art_filter').removeClass('sect_art');
+      }
+      else {
+        $(".sect_art_filter").attr('data-allpages', data["sectpages"]);
+        $('.sect_art_filter').addClass('sect_art').removeClass('sect_art_filter');
+        $(".sect_art").show();
+      }
+
+      if (data["buttonsect"] == "N") {
+        $(".sect_art").hide();
+        $(".sect_art_filter").hide();
+      }
+
+      /*console.log(data["elemsect"]);
+       console.log(data["sectpages"]);*/
+
+    },
+    error: function (xhr, status, error) {
+      console.error('Ошибка AJAX:', error);
+    }
+  });
+
+}
 const articleSlider = new Swiper(".article-content__slider-el", {
   spaceBetween: 40,
   slidesPerView: 1,
